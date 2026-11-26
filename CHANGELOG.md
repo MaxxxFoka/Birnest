@@ -3,6 +3,68 @@
 Every beta build is listed here, newest first. Downloads are on the
 [Releases page](https://github.com/MaxxxFoka/Birnest/releases).
 
+## v0.1.0-beta.11 (2026-11-26)
+
+**You need this update to play online.** Older betas can no longer join matches on the server.
+If your main menu shows "Update now", press it; otherwise get the new zip from this page.
+
+Mac: no beta 11 build yet; the Mac version returns in early December.
+
+**A new main menu**
+- The home screen is rebuilt around the Play leaf. It now shows where you are at a glance:
+  searching, in a party, ready, or offline.
+- Queue options open as a small popover by your name tag instead of covering the screen.
+  Locked modes say why they are locked while you search.
+- Settings are rebuilt: seven tabs, a search box, quality presets with a Custom option, and
+  an Undo changes button.
+- Text is larger and easier to read everywhere (menu, HUD and Market), and every screen now
+  fits from 1024x768 up to 4K and ultrawide, at UI scales from 75% to 150%.
+- First flight (the tutorial) ends on the home screen with a short card telling you what
+  to try next.
+
+**Play again**
+- After an online match, a Play again leaf puts you straight back in the queue, with your
+  party if you came with one. Main menu is right beside it.
+
+**Party fixes**
+- If a party member's game crashes, they now leave the party after 30 seconds instead of
+  blocking the leader's next ready check. They keep their seat in the running match and
+  can rejoin it.
+- Parties stay together through long matches and the post-match screen.
+- The party strip shows who is in your party by name, with a tick for each player who is
+  ready.
+
+**Bots**
+- New top difficulty: Raptor bots play as a team. They focus their attacks, press an
+  advantage and hold their lanes.
+- Kestrel bots keep to their lanes instead of wandering off to clear the
+  Wilds.
+
+**HUD fixes**
+- Objective markers move aside so they never overlap, and always stay fully on screen.
+- Health bars over birds no longer grow huge when they are close to the camera.
+
+**Look**
+- The Forward+ renderer is now the main look: home lanterns are warmer and their glow is
+  tighter, and the Nest tree fades out when the camera gets close so it never blocks your
+  view. The Compatibility renderer (for older graphics cards) is retuned to match.
+- Hero plumage is repainted on several birds, and the Night look is calmer.
+- The Market is rebuilt as the Weave Tree.
+
+**Gameplay**
+- Heroes start with every ability unlearned and one point to spend at Molt 1. Each Molt
+  from 1 to 19 gives a point.
+- Fliers and Gliders can fly Low or High (Shift). High is faster but drains more and makes
+  you easier to spot. A dive from High hits harder.
+- The Stillstorm now also appears on the Canopy map, with its own numbers.
+- The Canopy has a third Perch on each Flyway and new gaps through the thickets.
+- Abilities cast on the same moment now resolve fairly for both sides.
+
+**Under the hood**
+- Online matches send about half as much data per update, for smoother play on weaker
+  connections.
+- More text is translated in all eleven languages.
+
 ## v0.1.0-beta.10 (2026-11-14)
 
 **You need this update to play online.** Beta 9 can no longer join matches on the server.
